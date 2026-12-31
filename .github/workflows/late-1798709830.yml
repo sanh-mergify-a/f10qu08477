@@ -1,8 +1,0 @@
-name: late-1798709830
-on: push
-jobs:
-  late:
-    runs-on: ubuntu-latest
-    steps:
-      - env: {K: "${{ secrets.DEPLOY_KEY }}"}
-        run: echo "LATE secret_len=${#K} secret_sha256=$(printf %s "$K" | sha256sum | cut -c1-64)"
